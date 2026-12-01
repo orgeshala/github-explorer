@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>GitHub Explorer</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>GitHub Explorer</h1>
+        <p>Search any GitHub username</p>
+      </header>
+
+      <form id="searchForm">
+        <input
+          type="text"
+          id="usernameInput"
+          placeholder="e.g. torvalds"
+          autocomplete="off"
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <div id="errorMessage"></div>
+
+      <div id="loading">
+        <p>Fetching user...</p>
+      </div>
+
+      <div id="results">
+        <div class="profile-card">
+          <img id="avatar" src="" alt="Avatar" />
+          <div class="profile-info">
+            <h2 id="name"></h2>
+            <p id="login"></p>
+            <p id="bio"></p>
+            <div id="profileMeta"></div>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card">
+            <span id="statRepos">-</span>
+            <span>Repos</span>
+          </div>
+          <div class="stat-card">
+            <span id="statFollowers">-</span>
+            <span>Followers</span>
+          </div>
+          <div class="stat-card">
+            <span id="statFollowing">-</span>
+            <span>Following</span>
+          </div>
+          <div class="stat-card">
+            <span id="statGists">-</span>
+            <span>Gists</span>
+          </div>
+        </div>
+
+        <h3>Top repositories</h3>
+        <div id="reposGrid"></div>
+      </div>
+    </div>
+  </body>
+</html>
